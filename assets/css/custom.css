@@ -1,0 +1,238 @@
+/* =================================================================
+   CUSTOM STYLES — Muhammad Mairaj Portfolio
+   Extends the Massively template
+   ================================================================= */
+
+/* Video wrapper for YouTube embeds */
+.videowrapper {
+	position: relative;
+	padding-bottom: 56.25%;
+	height: 0;
+	overflow: hidden;
+	max-width: 100%;
+	margin-bottom: 1.5em;
+}
+
+.videowrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+/* Profile image in About section */
+.profile-img {
+	display: block;
+	max-width: 280px;
+	border-radius: 8px;
+	margin: 0 auto 2em auto;
+}
+
+/* Work Experience entries */
+.work-entry {
+	display: flex;
+	align-items: flex-start;
+	gap: 1.5em;
+	padding: 2em 0;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+	text-align: left;
+}
+
+.work-entry:last-child {
+	border-bottom: none;
+}
+
+.work-logo {
+	flex-shrink: 0;
+	width: 64px;
+	height: 64px;
+	border-radius: 8px;
+	object-fit: contain;
+	background: rgba(0, 0, 0, 0.03);
+	padding: 8px;
+}
+
+.work-logo-placeholder {
+	flex-shrink: 0;
+	width: 64px;
+	height: 64px;
+	border-radius: 8px;
+	background: rgba(0, 0, 0, 0.06);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.7em;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #555;
+}
+
+.work-details {
+	flex: 1;
+}
+
+.work-details h3 {
+	font-size: 1.1em;
+	margin-bottom: 0.1em;
+	color: #212931;
+}
+
+.work-details .work-role {
+	font-style: italic;
+	color: #666;
+	margin-bottom: 0.3em;
+	font-size: 0.9em;
+}
+
+.work-details .work-date {
+	font-size: 0.8em;
+	color: #888;
+	margin-bottom: 0.8em;
+}
+
+.work-details p {
+	font-size: 0.9em;
+	color: #444;
+}
+
+.work-details ul {
+	list-style: disc;
+	padding-left: 1.2em;
+	margin-bottom: 0.5em;
+}
+
+.work-details ul li {
+	padding-left: 0;
+	font-size: 0.9em;
+	line-height: 1.65;
+	margin-bottom: 0.4em;
+	color: #444;
+}
+
+/* Skills flashcards carousel */
+.skills-carousel {
+	position: relative;
+	overflow: hidden;
+	margin: 2em 0;
+}
+
+.skills-track {
+	display: flex;
+	transition: transform 0.4s ease;
+}
+
+.skill-card {
+	min-width: 100%;
+	box-sizing: border-box;
+	padding: 2.5em 2em;
+	background: rgba(0, 0, 0, 0.03);
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 12px;
+	text-align: center;
+}
+
+.skill-card h3 {
+	font-size: 1.3em;
+	margin-bottom: 1em;
+	color: #212931;
+}
+
+.skill-card .skill-items {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.6em;
+}
+
+.skill-card .skill-items span {
+	display: inline-block;
+	padding: 0.5em 1em;
+	background: rgba(0, 0, 0, 0.04);
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	border-radius: 100px;
+	font-size: 0.85em;
+	color: #333;
+	transition: background 0.2s, border-color 0.2s;
+}
+
+.skill-card .skill-items span:hover {
+	background: rgba(0, 0, 0, 0.08);
+	border-color: rgba(0, 0, 0, 0.2);
+}
+
+.skills-nav {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1.5em;
+	margin-top: 1.5em;
+}
+
+.skills-nav button {
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 1px solid rgba(0, 0, 0, 0.15);
+	background: rgba(0, 0, 0, 0.03);
+	color: #212931;
+	font-size: 1.2em;
+	cursor: pointer;
+	transition: background 0.2s, border-color 0.2s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.skills-nav button:hover {
+	background: rgba(0, 0, 0, 0.08);
+	border-color: rgba(0, 0, 0, 0.3);
+}
+
+.skills-dots {
+	display: flex;
+	gap: 0.5em;
+}
+
+.skills-dots span {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.15);
+	transition: background 0.2s;
+	cursor: pointer;
+}
+
+.skills-dots span.active {
+	background: rgba(0, 0, 0, 0.5);
+}
+
+/* Coursework & Certs side by side */
+.edu-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 3em;
+	text-align: left;
+}
+
+@media screen and (max-width: 736px) {
+	.edu-grid {
+		grid-template-columns: 1fr;
+		gap: 2em;
+	}
+
+	.work-entry {
+		flex-direction: column;
+		gap: 1em;
+	}
+
+	.work-logo, .work-logo-placeholder {
+		width: 48px;
+		height: 48px;
+	}
+
+	.profile-img {
+		max-width: 200px;
+	}
+}
