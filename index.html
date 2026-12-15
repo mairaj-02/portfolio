@@ -78,7 +78,7 @@
 									</header>
 									<a class="image fit"><img src="sources/actual_pcb.png" alt="15W DC-DC Buck Converter PCB" /></a>
 									<p><b>Objective:</b> Design and build a 15W DC-DC buck converter from schematic to physical PCB, covering the full design lifecycle.<br />
-									<b>Result:</b> A working converter with custom PCB design in KiCAD, simulation validation in LTSpice, component selection, soldering, and physical testing.</p>
+									<b>What I Did:</b> I ran a full simulation of the converter in LTspice — first with ideal parts, then with parasitics included. The theoretical efficiency achieved was around 90%, which was sufficient for my requirements. The entire circuit was then designed in KiCAD with proper component selection and footprint matching. I designed it while keeping EMI to a minimum, using Claude and Reddit to review my design for the lowest EMI and most efficient packaging.</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/mairaj-02/Buck_Converter" target="_blank" class="button">View on GitHub</a></li>
 									</ul>
@@ -92,7 +92,7 @@
 									</header>
 									<a class="image fit"><img src="sources/robotic_arm.png" alt="6-DOF Robotic Arm" /></a>
 									<p><b>Objective:</b> Engineer a six-degree-of-freedom robotic arm with precise servo-driven control and sustainable materials.<br />
-									<b>Result:</b> A functional robotic arm designed in SolidWorks with servo-based articulation, capable of precise multi-axis movement.</p>
+									<b>What I Did:</b> I built this as an academic project. The whole assembly was made part by part, including the PCB housing, base, mounting and support structure, gripper, and claws. The work was done with some help from my instructor and design reviews plus suggestions from Claude.</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/mairaj-02/robotic_arm" target="_blank" class="button">View on GitHub</a></li>
 									</ul>
@@ -106,7 +106,7 @@
 									</header>
 									<a class="image fit"><img src="sources/generator.png" alt="Three-phase brushless permanent magnet generator" /></a>
 									<p><b>Objective:</b> Design and build a three-phase brushless permanent magnet generator with real-time power monitoring.<br />
-									<b>Result:</b> A working generator with INA219 sensor integration and Arduino-based data acquisition for real-time power output monitoring.</p>
+									<b>What I Did:</b> I worked in a team of six building this permanent magnet generator. I was responsible for the Arduino and sensor integration for monitoring the power and voltage being generated. The team delivered the entire project — from designing to 3D printing the mechanical housing, buying magnets, and winding the coil on the stator. I used an INA219 with Arduino to get terminal voltage and power. We won third place, judged on how high our terminal voltage was and how good our efficiency was.</p>
 									<ul class="actions special">
 										<li><a href="https://drive.google.com/drive/folders/1sl5pnn2XzJJ7B6lYp_t9BOTHmSJblQsv?usp=sharing" target="_blank" class="button">View Documentation</a></li>
 									</ul>
@@ -119,8 +119,8 @@
 										Robot</h2>
 									</header>
 									<a class="image fit"><img src="sources/Line_following_robot.png" alt="Analog line-following robot" /></a>
-									<p><b>Objective:</b> Design a purely analog autonomous line-following vehicle using no microcontroller or software.<br />
-									<b>Result:</b> A working robot using LM393 comparators and closed-loop feedback control for autonomous line tracking — no code involved.</p>
+									<p><b>Objective:</b> Design a purely analogue autonomous line-following vehicle using no microcontroller or software.<br />
+									<b>What I Did:</b> As a control systems coursework project, in a team of three, we built this robot. We designed the PCB, ordered the components, soldered everything, and tested and debugged the final product. The project involved no digital or microcontroller parts. Everything was analogue, with LM393 comparators doing the heavy work of guiding the robot car onto the path by comparing the amount of light reflected from the ground versus from the path.</p>
 									<ul class="actions special">
 										<li><a href="https://youtube.com/shorts/3ivqIc-HEKQ?feature=share" target="_blank" class="button">Watch Demo</a></li>
 									</ul>
@@ -134,7 +134,7 @@
 									</header>
 									<a class="image fit"><img src="sources/gonio.png" alt="Amateur goniometer for PV cell measurement" /></a>
 									<p><b>Objective:</b> Build an automated system for measuring photovoltaic cell output at various angles for research purposes.<br />
-									<b>Result:</b> A rotating arm system with custom PCB, 3D-printed fixtures, and Arduino-based servo control for angle-dependent PV measurements.</p>
+									<b>What I Did:</b> As a research assistant for a professor, I was tasked with building an initial prototype for a robotic arm. I designed the rotating arm and mount in SolidWorks and fixed it on a NEMA 17 stepper motor. By controlling the NEMA 17 through the Arduino serial monitor, I was able to control the rotation of the arm to a precision of 2.8 degrees per step. The whole project was done for the PV Lab, where they wanted to measure how well a PV cell captures light intensity at various angles on a 180-degree circular path. After building the prototype, I built a PCB that plugs into the Arduino with all the passive and analogue components soldered onto it.</p>
 									<ul class="actions special">
 										<li><a href="https://www.youtube.com/watch?v=WoGf7QEE9P0&t=74s" target="_blank" class="button">Watch Demo</a></li>
 									</ul>
@@ -148,7 +148,7 @@
 									</header>
 									<a class="image fit"><img src="sources/polyu-gur.png" alt="PolyU course review platform" /></a>
 									<p><b>Objective:</b> Build a full-stack web application for PolyU students to discover, review, and rate GUR courses.<br />
-									<b>Result:</b> A responsive web app built with Flask, SQLite, and Bootstrap enabling students to share course experiences and ratings.</p>
+									<b>What I Did:</b> As a frustrated freshman, I had no systematic way to get insights into how good a course was or whether I should take it. I would ask senior students who had taken it, but most of them never responded. So I built this web app that lets students submit their feedback, and any other student can just visit the website, look for reviews and grades people got, and decide for themselves if the course is good or not.</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/mairaj-02/polyu-course-review" target="_blank" class="button">View on GitHub</a></li>
 									</ul>
@@ -164,10 +164,20 @@
 										<iframe src="https://www.youtube.com/embed/W3DE77FCuYs" width="560" height="315" frameborder="0" allowfullscreen></iframe>
 									</div>
 									<p><b>Objective:</b> Build a full-stack application for managing job applications, deadlines, and status updates.<br />
-									<b>Result:</b> An intuitive dashboard interface built with Flask and JavaScript for tracking applications through every stage of the job search process.</p>
+									<b>What I Did:</b> In my first year, I was learning to code by myself, and in doing so I stumbled upon CS50 from Harvard. The course culminates with a project that the student has to build from scratch. So I built this Job Tracker — a web app that lets you track your applications and their status or result.</p>
 									<ul class="actions special">
 										<li><a href="https://youtu.be/W3DE77FCuYs" target="_blank" class="button">Watch Demo</a></li>
 									</ul>
+								</article>
+
+								<!-- MEP Design -->
+								<article>
+									<header>
+										<h2>MEP<br />
+										Design</h2>
+									</header>
+									<p><b>Objective:</b> Design scalable MEP layouts for an EV car park and a PolyU Industrial Centre floor, covering electrical distribution, lighting, and compliance with Hong Kong standards.<br />
+									<b>What I Did:</b> For the EV car park, I designed the full MEP layout — charger placement, electrical distribution, load calculations, and cable routing — optimising locations based on coverage, accessibility, demand/diversity, and future expansion. For the PolyU Industrial Centre, I designed the lighting scheme for an entire floor using DIALux evo following the HK Building Energy Code, then coordinated the final luminaire distribution, switching zones, and electrical layout in AutoCAD.</p>
 								</article>
 
 							</section>
